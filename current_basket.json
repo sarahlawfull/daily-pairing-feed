@@ -1,14 +1,25 @@
 {
-  "generated_at": "2026-11-28T15:48:05.150346+00:00",
+  "generated_at": "2026-12-01T12:36:21.127332+00:00",
+  "featured_merchant": "8wines",
+  "merchant_name": "8wines",
+  "merchant_mid": "106707",
+  "merchant_basket_url": "https://www.awin1.com/pclick.php?p=45999360799&a=3132726&m=106707",
+  "merchants": {
+    "8wines": {
+      "name": "8wines",
+      "mid": "106707",
+      "basket_url": "https://www.awin1.com/pclick.php?p=45999360799&a=3132726&m=106707"
+    }
+  },
   "headline": "Here are your exact picks for the week to unlock free shipping!",
-  "caption": "🌦️🍷 Surviving UK Weather with Style: Dinner + Wine Pairing Case! 🌧️☀️\n\nHey, fellow food and wine lovers! As the UK weather continues its dramatic flair with a mix of rain and clear skies, we've got the perfect solution to add a splash of joy to your dinner plans. Say hello to our '6-Day Weather Survival Case' — six delicious dinners paired with six equally delightful wines. Because when the weather can't make up its mind, we can help you make up yours! 😉\n\n✨ **Unlock Free Delivery!** ✨ A mixed case of these six bottles will not only elevate your dining experience but also unlock free delivery. It's a win-win for your taste buds and your wallet! 💸\n\n🌟 **Highlight Reel** 🌟\n- **Beef Bourguignon + Jean-Marc Burgaud Les Vignes de Lantignie Beaujolais Villages 2025 (£14.05)**: Dive into this classic dish with a wine that mirrors the stew's earthy, red fruit notes. Perfect for a rainy day snug in. 🌧️🍲\n  \n- **Chicken Caesar Salad + Tinazzi Ca de Rocchi Ista Pinot Grigio 2025 (£9.94)**: Brighten up a clear Wednesday with this zesty pairing. The Pinot Grigio's acidity beautifully cuts through the creamy dressing, making it a mid-week refresher. ☀️🥗\n\n- **Cottage Pie + Klet Brda Bagueri Merlot 2021 (£15.64)**: As Thursday ushers in clear skies, warm up with a comforting cottage pie and a Merlot that boasts plum and dark berry notes. A cosy evening awaits! 🥧🍇\n\nIntrigued? Head over to our website's pairings page to grab this delightful 6-bottle case and make your week of dinners an event to remember! 🍽️🍾\n\n#WinePairing #UKWeather #DinnerInspiration #FreeDelivery #WineLovers #WeatherSurvival #TheDailyPairing\n\nCheers to delicious dinners and perfectly paired wines! 🥂✨",
+  "caption": "🌧️☀️🍷 \"UK weather got you guessing what's for dinner? Fear not! Our '7-Day Weather Survival Case' has you covered with perfect pairings for each forecasted mood. From rainy days to clear skies, your dinner and wine game is sorted! 🍽️✨\n\n🎉 Get 7 incredible bottles from 8wines, and unlock free delivery! Because who doesn't love a bargain with a side of deliciousness? 🛒🍾 #WineAndDine\n\n🌟 Stand-out Pairings:\n- Today’s drizzle calls for Beef Bourguignon paired with Jean-Marc Burgaud Les Vignes de Lantignie Beaujolais Villages 2025. Earthy, red fruit notes match the stew's richness. Perfect for a cosy night in! 🍷🥘\n- Clear skies on Wednesday? Dive into a creamy Mushroom Risotto paired with Damilano Barbera d'Asti 2024. Its bright acidity cuts right through that Parmesan goodness. 🧀🍷\n- Sunday’s scattered clouds are perfect for a classic Roast Lamb with J. Lohr South Ridge Syrah 2023. Dark berries and savory spices make this a match made in culinary heaven. 🐑🍷\n\nHead over to our website's pairings page to grab your 7-day case and let the weather dictate your delicious journey! 🌦️❤️ #WinePairing #DinnerInspiration #UKWeather\n\nCheers to weather-proof dining! 🥂\"",
   "currency": "GBP",
-  "total_case_value": 92.03,
+  "total_case_value": 108.47,
   "items": [
     {
       "day_name": "Today",
-      "weather_description": "moderate rain",
-      "temperature_c": 8,
+      "weather_description": "light rain",
+      "temperature_c": 14,
       "dish": "Beef bourguignon",
       "expert_notes": "Earthy, red fruit notes that traditionally mirror the wine used in the stew.",
       "wine_title": "Jean-Marc Burgaud Les Vignes de Lantignie Beaujolais Villages 2025",
@@ -16,11 +27,11 @@
       "price_display": "£14.05",
       "price_float": 14.05,
       "affiliate_link": "https://www.awin1.com/pclick.php?p=45999360799&a=3132726&m=106707",
-      "image_url": "https://iili.io/oBIDEas.png"
+      "image_url": "https://iili.io/oC8Pebs.png"
     },
     {
-      "day_name": "Sunday",
-      "weather_description": "light rain",
+      "day_name": "Wednesday",
+      "weather_description": "clear sky",
       "temperature_c": 9,
       "dish": "Mushroom Risotto",
       "expert_notes": "Earthy notes mirror the mushrooms, while bright acidity cuts through the creamy parmesan and butter.",
@@ -29,51 +40,12 @@
       "price_display": "£13.26",
       "price_float": 13.26,
       "affiliate_link": "https://www.awin1.com/pclick.php?p=44329951099&a=3132726&m=106707",
-      "image_url": "https://iili.io/oBIDPoB.png"
-    },
-    {
-      "day_name": "Monday",
-      "weather_description": "light rain",
-      "temperature_c": 12,
-      "dish": "Chicken Casserole (creamy)",
-      "expert_notes": "Rich, buttery texture to match the creaminess of the casserole.",
-      "wine_title": "El Enemigo Syrah Viognier 2023",
-      "wine_type": "Viognier",
-      "price_display": "£19.06",
-      "price_float": 19.06,
-      "affiliate_link": "https://www.awin1.com/pclick.php?p=46968602563&a=3132726&m=106707",
-      "image_url": "https://iili.io/oBIbJVI.png"
-    },
-    {
-      "day_name": "Tuesday",
-      "weather_description": "light rain",
-      "temperature_c": 12,
-      "dish": "Chicken Casserole (tomato)",
-      "expert_notes": "Earthy, savory notes and high acidity to balance the tomato base.",
-      "wine_title": "Felsina Berardenga Chianti Classico 2022",
-      "wine_type": "Chianti",
-      "price_display": "£20.08",
-      "price_float": 20.08,
-      "affiliate_link": "https://www.awin1.com/pclick.php?p=41446412584&a=3132726&m=106707",
-      "image_url": "https://iili.io/oBIbMf1.png"
-    },
-    {
-      "day_name": "Wednesday",
-      "weather_description": "clear sky",
-      "temperature_c": 8,
-      "dish": "Chicken Caesar Salad",
-      "expert_notes": "Zesty acidity to cut through the creamy dressing and complement the chicken.",
-      "wine_title": "Tinazzi Ca de Rocchi Ista Pinot Grigio 2025",
-      "wine_type": "Pinot Grigio",
-      "price_display": "£9.94",
-      "price_float": 9.94,
-      "affiliate_link": "https://www.awin1.com/pclick.php?p=44913004444&a=3132726&m=106707",
-      "image_url": "https://iili.io/oBIbib4.png"
+      "image_url": "https://iili.io/oC8iEv9.png"
     },
     {
       "day_name": "Thursday",
-      "weather_description": "clear sky",
-      "temperature_c": 6,
+      "weather_description": "overcast clouds",
+      "temperature_c": 7,
       "dish": "Cottage Pie",
       "expert_notes": "Plum and dark berry fruit with soft tannins to match the savory beef.",
       "wine_title": "Klet Brda Bagueri Merlot 2021",
@@ -81,7 +53,59 @@
       "price_display": "£15.64",
       "price_float": 15.64,
       "affiliate_link": "https://www.awin1.com/pclick.php?p=45578527298&a=3132726&m=106707",
-      "image_url": "https://iili.io/oBImfqP.png"
+      "image_url": "https://iili.io/oC8igja.png"
+    },
+    {
+      "day_name": "Friday",
+      "weather_description": "overcast clouds",
+      "temperature_c": 10,
+      "dish": "Chicken Casserole (creamy)",
+      "expert_notes": "Rich, buttery texture to match the creaminess of the casserole.",
+      "wine_title": "El Enemigo Syrah Viognier 2023",
+      "wine_type": "Viognier",
+      "price_display": "£19.06",
+      "price_float": 19.06,
+      "affiliate_link": "https://www.awin1.com/pclick.php?p=46968602563&a=3132726&m=106707",
+      "image_url": "https://iili.io/oC8imjs.png"
+    },
+    {
+      "day_name": "Saturday",
+      "weather_description": "overcast clouds",
+      "temperature_c": 9,
+      "dish": "Chicken Casserole (tomato)",
+      "expert_notes": "Earthy, savory notes and high acidity to balance the tomato base.",
+      "wine_title": "Arillo in Terrabianca Poggio Croce Chianti Classico Riserva 2021",
+      "wine_type": "Chianti",
+      "price_display": "£20.72",
+      "price_float": 20.72,
+      "affiliate_link": "https://www.awin1.com/pclick.php?p=45944258753&a=3132726&m=106707",
+      "image_url": "https://iili.io/oC8sonj.png"
+    },
+    {
+      "day_name": "Sunday",
+      "weather_description": "scattered clouds",
+      "temperature_c": 8,
+      "dish": "Roast Lamb",
+      "expert_notes": "Dark berries, savory spice, and smooth tannins complement the earthy roasted flavors of the lamb.",
+      "wine_title": "J. Lohr South Ridge Syrah 2023",
+      "wine_type": "Syrah / Shiraz",
+      "price_display": "£16.00",
+      "price_float": 16.0,
+      "affiliate_link": "https://www.awin1.com/pclick.php?p=46316803254&a=3132726&m=106707",
+      "image_url": "https://iili.io/oC8sX9t.png"
+    },
+    {
+      "day_name": "Monday",
+      "weather_description": "scattered clouds",
+      "temperature_c": 8,
+      "dish": "Lasagne",
+      "expert_notes": "High acidity and red cherry fruit to balance the rich tomato and meat sauce.",
+      "wine_title": "Escorihuela Gascon Reserve Sangiovese 2026",
+      "wine_type": "Sangiovese",
+      "price_display": "£9.74",
+      "price_float": 9.74,
+      "affiliate_link": "https://www.awin1.com/pclick.php?p=46968602578&a=3132726&m=106707",
+      "image_url": "https://iili.io/oC8Lxbn.png"
     }
   ]
 }
