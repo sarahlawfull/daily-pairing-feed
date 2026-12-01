@@ -1,90 +1,64 @@
 {
-  "generated_at": "2026-12-01T12:36:21.127332+00:00",
+  "generated_at": "2026-12-01T18:21:50.568707+00:00",
   "featured_merchant": "8wines",
   "merchant_name": "8wines",
   "merchant_mid": "106707",
-  "merchant_basket_url": "https://www.awin1.com/pclick.php?p=45999360799&a=3132726&m=106707",
+  "merchant_basket_url": "https://www.awin1.com/pclick.php?p=45935156489&a=3132726&m=106707",
   "merchants": {
     "8wines": {
       "name": "8wines",
       "mid": "106707",
-      "basket_url": "https://www.awin1.com/pclick.php?p=45999360799&a=3132726&m=106707"
+      "basket_url": "https://www.awin1.com/pclick.php?p=45935156489&a=3132726&m=106707"
     }
   },
   "headline": "Here are your exact picks for the week to unlock free shipping!",
-  "caption": "🌧️☀️🍷 \"UK weather got you guessing what's for dinner? Fear not! Our '7-Day Weather Survival Case' has you covered with perfect pairings for each forecasted mood. From rainy days to clear skies, your dinner and wine game is sorted! 🍽️✨\n\n🎉 Get 7 incredible bottles from 8wines, and unlock free delivery! Because who doesn't love a bargain with a side of deliciousness? 🛒🍾 #WineAndDine\n\n🌟 Stand-out Pairings:\n- Today’s drizzle calls for Beef Bourguignon paired with Jean-Marc Burgaud Les Vignes de Lantignie Beaujolais Villages 2025. Earthy, red fruit notes match the stew's richness. Perfect for a cosy night in! 🍷🥘\n- Clear skies on Wednesday? Dive into a creamy Mushroom Risotto paired with Damilano Barbera d'Asti 2024. Its bright acidity cuts right through that Parmesan goodness. 🧀🍷\n- Sunday’s scattered clouds are perfect for a classic Roast Lamb with J. Lohr South Ridge Syrah 2023. Dark berries and savory spices make this a match made in culinary heaven. 🐑🍷\n\nHead over to our website's pairings page to grab your 7-day case and let the weather dictate your delicious journey! 🌦️❤️ #WinePairing #DinnerInspiration #UKWeather\n\nCheers to weather-proof dining! 🥂\"",
+  "caption": "🌦️ 🍷 UK Weather Got You Down? Let's Make It a Dinner Party! 🍽️✨\n\nStuck under overcast skies and wondering what to whip up for dinner? Fear not! We've curated the ultimate '7-Day Weather Survival Case' with perfect wine pairings for every mood the UK weather throws your way! ☔️🌤️ \n\n📦 **Unlock FREE Delivery** with our fabulous mixed case of 7 wines, each one handpicked to elevate your weeknight meals without breaking the bank. 🎉💸\n\n🍟 **Wednesday Magic**: Nothing beats classic Fish and Chips paired with the crisp, bubbly charm of Grande Cuvee 1531 Cremant de Limoux Rose Brut. Those high acidity bubbles are the perfect match for crispy batter heaven! 🥂\n\n🌭 **Friday Faves**: Toad in the Hole cozied up with Momento Grenache Noir is a midweek treat. Juicy red fruits meet subtle spice, making every bite of sausage and batter a moment to savour. 🍷\n\n🐑 **Weekend Winner**: Roast Lamb on Saturday deserves the rich embrace of J. Lohr South Ridge Syrah. Think dark berries and smooth tannins wrapping around those earthy, roasted flavours. It's a match made in culinary heaven! 🍷🍖\n\nDon't let the British weather dictate your dinner plans! Head over to our website's pairings page to grab your case and make every night a deliciously paired affair. \n\n#WeatherandWine #DinnerDelights #UKWinePairing #WineLovers #FoodieFun #WineNot\n\n🍷✨🌧️ Let's turn this dreary weather into an excuse to wine and dine! 🍽️🥂",
   "currency": "GBP",
-  "total_case_value": 108.47,
+  "total_case_value": 100.92,
   "items": [
-    {
-      "day_name": "Today",
-      "weather_description": "light rain",
-      "temperature_c": 14,
-      "dish": "Beef bourguignon",
-      "expert_notes": "Earthy, red fruit notes that traditionally mirror the wine used in the stew.",
-      "wine_title": "Jean-Marc Burgaud Les Vignes de Lantignie Beaujolais Villages 2025",
-      "wine_type": "Cru Beaujolais",
-      "price_display": "£14.05",
-      "price_float": 14.05,
-      "affiliate_link": "https://www.awin1.com/pclick.php?p=45999360799&a=3132726&m=106707",
-      "image_url": "https://iili.io/oC8Pebs.png"
-    },
     {
       "day_name": "Wednesday",
       "weather_description": "clear sky",
       "temperature_c": 9,
-      "dish": "Mushroom Risotto",
-      "expert_notes": "Earthy notes mirror the mushrooms, while bright acidity cuts through the creamy parmesan and butter.",
-      "wine_title": "Damilano Barbera d'Asti 2024",
-      "wine_type": "Barbera",
+      "dish": "Fish and chips",
+      "expert_notes": "High acidity and bubbles to cut through the rich, oily batter.",
+      "wine_title": "Grande Cuvee 1531 Cremant de Limoux Rose Brut",
+      "wine_type": "Crémant or Prosecco",
       "price_display": "£13.26",
       "price_float": 13.26,
-      "affiliate_link": "https://www.awin1.com/pclick.php?p=44329951099&a=3132726&m=106707",
-      "image_url": "https://iili.io/oC8iEv9.png"
+      "affiliate_link": "https://www.awin1.com/pclick.php?p=45935156489&a=3132726&m=106707",
+      "image_url": "https://iili.io/oCPZyMB.png"
     },
     {
       "day_name": "Thursday",
       "weather_description": "overcast clouds",
       "temperature_c": 7,
-      "dish": "Cottage Pie",
-      "expert_notes": "Plum and dark berry fruit with soft tannins to match the savory beef.",
-      "wine_title": "Klet Brda Bagueri Merlot 2021",
-      "wine_type": "Merlot",
-      "price_display": "£15.64",
-      "price_float": 15.64,
-      "affiliate_link": "https://www.awin1.com/pclick.php?p=45578527298&a=3132726&m=106707",
-      "image_url": "https://iili.io/oC8igja.png"
+      "dish": "Chili con Carni",
+      "expert_notes": "Bold, jammy fruit and spice to match the heat and richness of the chili.",
+      "wine_title": "Adulation Zinfandel 2023",
+      "wine_type": "Zinfandel / Primitivo",
+      "price_display": "£12.40",
+      "price_float": 12.4,
+      "affiliate_link": "https://www.awin1.com/pclick.php?p=46031645011&a=3132726&m=106707",
+      "image_url": "https://iili.io/oCPtoPI.png"
     },
     {
       "day_name": "Friday",
-      "weather_description": "overcast clouds",
-      "temperature_c": 10,
-      "dish": "Chicken Casserole (creamy)",
-      "expert_notes": "Rich, buttery texture to match the creaminess of the casserole.",
-      "wine_title": "El Enemigo Syrah Viognier 2023",
-      "wine_type": "Viognier",
-      "price_display": "£19.06",
-      "price_float": 19.06,
-      "affiliate_link": "https://www.awin1.com/pclick.php?p=46968602563&a=3132726&m=106707",
-      "image_url": "https://iili.io/oC8imjs.png"
+      "weather_description": "broken clouds",
+      "temperature_c": 8,
+      "dish": "Toad in the Hole",
+      "expert_notes": "Juicy red fruit and subtle spice to complement the sausages and batter.",
+      "wine_title": "Momento Grenache Noir 2023",
+      "wine_type": "Grenache / Garnacha",
+      "price_display": "£21.98",
+      "price_float": 21.98,
+      "affiliate_link": "https://www.awin1.com/pclick.php?p=46399776823&a=3132726&m=106707",
+      "image_url": "https://iili.io/oCPtOiB.png"
     },
     {
       "day_name": "Saturday",
       "weather_description": "overcast clouds",
       "temperature_c": 9,
-      "dish": "Chicken Casserole (tomato)",
-      "expert_notes": "Earthy, savory notes and high acidity to balance the tomato base.",
-      "wine_title": "Arillo in Terrabianca Poggio Croce Chianti Classico Riserva 2021",
-      "wine_type": "Chianti",
-      "price_display": "£20.72",
-      "price_float": 20.72,
-      "affiliate_link": "https://www.awin1.com/pclick.php?p=45944258753&a=3132726&m=106707",
-      "image_url": "https://iili.io/oC8sonj.png"
-    },
-    {
-      "day_name": "Sunday",
-      "weather_description": "scattered clouds",
-      "temperature_c": 8,
       "dish": "Roast Lamb",
       "expert_notes": "Dark berries, savory spice, and smooth tannins complement the earthy roasted flavors of the lamb.",
       "wine_title": "J. Lohr South Ridge Syrah 2023",
@@ -92,20 +66,46 @@
       "price_display": "£16.00",
       "price_float": 16.0,
       "affiliate_link": "https://www.awin1.com/pclick.php?p=46316803254&a=3132726&m=106707",
-      "image_url": "https://iili.io/oC8sX9t.png"
+      "image_url": "https://iili.io/oCPtmRs.png"
+    },
+    {
+      "day_name": "Sunday",
+      "weather_description": "overcast clouds",
+      "temperature_c": 7,
+      "dish": "Roast Chicken",
+      "expert_notes": "Full-bodied white to complement the savory, roasted flavors of the bird.",
+      "wine_title": "Jordan Inspector Peringuey Chenin Blanc 2024",
+      "wine_type": "Chenin Blanc",
+      "price_display": "£13.19",
+      "price_float": 13.19,
+      "affiliate_link": "https://www.awin1.com/pclick.php?p=45176292837&a=3132726&m=106707",
+      "image_url": "https://iili.io/oCPbAQ4.png"
     },
     {
       "day_name": "Monday",
-      "weather_description": "scattered clouds",
-      "temperature_c": 8,
-      "dish": "Lasagne",
-      "expert_notes": "High acidity and red cherry fruit to balance the rich tomato and meat sauce.",
-      "wine_title": "Escorihuela Gascon Reserve Sangiovese 2026",
-      "wine_type": "Sangiovese",
-      "price_display": "£9.74",
-      "price_float": 9.74,
-      "affiliate_link": "https://www.awin1.com/pclick.php?p=46968602578&a=3132726&m=106707",
-      "image_url": "https://iili.io/oC8Lxbn.png"
+      "weather_description": "overcast clouds",
+      "temperature_c": 7,
+      "dish": "Fish pie (creamy)",
+      "expert_notes": "Crisp acidity and mineral notes to balance the rich, creamy sauce.",
+      "wine_title": "Jordan Unoaked Chardonnay 2024",
+      "wine_type": "Unoaked Chardonnay / Chablis",
+      "price_display": "£11.69",
+      "price_float": 11.69,
+      "affiliate_link": "https://www.awin1.com/pclick.php?p=46316803245&a=3132726&m=106707",
+      "image_url": "https://iili.io/oCPmsiQ.png"
+    },
+    {
+      "day_name": "Tuesday",
+      "weather_description": "overcast clouds",
+      "temperature_c": 7,
+      "dish": "Slow cooked Pulled Pork",
+      "expert_notes": "Sweet and spicy notes in the wine match the BBQ flavors of the pork.",
+      "wine_title": "Adulation Zinfandel 2023",
+      "wine_type": "Zinfandel",
+      "price_display": "£12.40",
+      "price_float": 12.4,
+      "affiliate_link": "https://www.awin1.com/pclick.php?p=46031645011&a=3132726&m=106707",
+      "image_url": "https://iili.io/oCPpA12.png"
     }
   ]
 }
